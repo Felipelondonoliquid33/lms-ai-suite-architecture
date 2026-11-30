@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/banner.svg" alt="LMS-Agnostic AI Learning Suite Banner" width="100%" />
+</div>
+
 # LMS-Agnostic AI Learning Suite — Open-Standards Architecture & Protocol
 
 > **Vendor-Agnostic AI Learning Ecosystem for Any LTI 1.3 LMS** (Moodle 5.2+, Blackboard Ultra, Canvas, D2L Brightspace) — Captures clean learning signals via **LTI 1.3 Advantage + xAPI 2.0**, interprets real skill gaps with configurable AI (cloud or private Ollama), and adapts learning in real time **without touching LMS core code**.
